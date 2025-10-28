@@ -19,3 +19,9 @@ Absolute Path - a file path starting with / that specifies a unique location
 Relative Path - a file path srtating with . that difines the realtion to the current working directory 
 
 -- .. - used with Relative path to denote the parent directory 
+
+
+## Git Notes 
+- git add <filename> - adds a file name and its changes to staging.
+- git commit - create a save state 
+	- -m "(message)" - add a PROFESSIONAL commit message
